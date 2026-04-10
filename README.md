@@ -22,6 +22,16 @@ TALIS is designed to support semantic access to political speech data across mul
 5. Summarizing retrieved speeches
 6. Generating a final answer grounded in the retrieved context
 
+## Example
+
+### User query and retrieved speeches
+
+![TALIS Example 1](hk.png)
+
+### Generated answer
+
+![TALIS Example 2](Greendeal.png)
+
 ---
 
 ## Tech Stack
@@ -57,13 +67,3 @@ The prototype works with a Parquet dataset of European Parliament speeches.
 **Example Dependencies:**
 ```bash
 pip install pandas llama-cpp-python FlagEmbedding qdrant-client pyarrow
-
-## Example
-
-### User query and retrieved speeches
-
-![TALIS Example 1](hk.png)
-
-### Generated answer
-
-![TALIS Example 2](Greendeal.png)
