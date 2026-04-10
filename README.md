@@ -24,11 +24,11 @@ TALIS is designed to support semantic access to political speech data across mul
 
 ## Example
 
-### User query and retrieved speeches
+### How has the European Parliament addressed the erosion of democratic freedoms in Hong Kong, and what positions have Members of the European Parliament taken regarding EU–China relations in this context?
 
 ![TALIS Example 1](hk.png)
 
-### Generated answer
+### Why is the Greendeal important for Europe?
 
 ![TALIS Example 2](Greendeal.png)
 
